@@ -181,10 +181,10 @@
   if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
 
   const groups = [
-    [".hero2-grid > :first-child, .page-head-row > :first-child, .split > :first-child, .teaser > :first-child, .hive-layout > :first-child, .contact-grid > :first-child", "reveal-left"],
+    [".hero2-grid > :first-child, .team-copy, .page-head-row > :first-child, .split > :first-child, .teaser > :first-child, .hive-layout > :first-child, .contact-grid > :first-child", "reveal-left"],
     [".hero2-grid > :last-child, .split > :last-child, .teaser > :last-child, .contact-grid > :last-child", "reveal-right"],
     [".hive li, .page-head .seal, .swatch", "reveal-zoom"],
-    [".band-head, .head-row, .trust, .tile, .card, .service, .commitment, .steps li, .belief, .review, .table-wrap, .table-note, .closing, .reach a, .photo-row .ph, .video-ph, .score, .chips, .sample-note, .footer-grid > *", ""],
+    [".band-head, .head-row, .trust, .defines li, .team-photo, .trades li, .team-sign, .tile, .card, .service, .commitment, .steps li, .belief, .review, .table-wrap, .table-note, .closing, .reach a, .photo-row .ph, .video-ph, .score, .chips, .sample-note, .footer-grid > *", ""],
   ];
   const seen = new Set();
   const items = [];

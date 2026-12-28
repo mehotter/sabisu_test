@@ -1109,3 +1109,45 @@ h2.h1 { font-size: var(--t-h1); }
 .sb-anim .sb-panel.in { opacity: 1; transform: none; filter: none; }
 .sb-anim .story-text > * { opacity: 0; transform: translateY(18px); transition: opacity 0.8s ease, transform 0.8s cubic-bezier(0.2, 0.7, 0.2, 1); transition-delay: var(--sb-delay, 0ms); }
 .sb-anim .story-text.in > * { opacity: 1; transform: none; }
+
+/* ===== Brand lockup: SABISU wordmark with tagline (deck slide 1) ===== */
+.brand { display: inline-flex; flex-direction: column; align-items: center; gap: 0.3rem; text-decoration: none; color: #6B7A1E; line-height: 1; flex-shrink: 0; }
+.brand .logo { display: block; width: 8.6rem; height: auto; overflow: visible; }
+.brand-tag { font-family: var(--sans); font-size: 0.6rem; font-style: italic; font-weight: 500; letter-spacing: 0.01em; color: var(--kinari); white-space: nowrap; }
+.brand:hover { color: var(--olive); }
+.brand:focus-visible { outline: 2px solid var(--sand); outline-offset: 4px; border-radius: 4px; }
+.brand-footer { color: var(--ivory); align-items: flex-start; }
+.brand-footer:hover { color: #fff; }
+.brand-footer .logo { width: 10rem; }
+.footer-tag { font-style: italic; margin-top: 0.6rem !important; }
+@media (min-width: 68.01rem) and (max-width: 1220px) { .brand-tag { display: none; } }
+@media (max-width: 54rem) { .brand { align-items: flex-start; } .brand-tag { font-size: 0.55rem; white-space: normal; max-width: 11rem; line-height: 1.25; } }
+@media (max-width: 380px) { .brand .logo { width: 7.4rem; } .brand-tag { max-width: 9.5rem; } }
+
+/* ===== Services: Team Sabisu (deck slide 4) ===== */
+.team-grid { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: clamp(2rem, 5vw, 4.5rem); align-items: start; }
+.team-copy h2 { margin-bottom: 1.5rem; }
+.team-copy p { color: var(--kinari); }
+.team-lede { font-family: var(--serif); font-size: var(--t-lead); color: var(--olive) !important; }
+.team-pull { font-family: var(--serif); font-size: 1.15rem; color: var(--olive) !important; border-left: 2px solid var(--sand); padding-left: 1rem; margin-top: 1.75rem; }
+.team-media { position: sticky; top: 6.5rem; display: grid; gap: 1rem; }
+.team-photo { margin: 0; border-radius: var(--r-lg, 22px); overflow: hidden; border: 1px solid var(--rule); box-shadow: 0 18px 40px -28px rgba(47, 55, 29, 0.45); }
+.team-photo img { display: block; width: 100%; height: auto; }
+.trades { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.75rem; }
+.trades li { margin: 0; }
+.trades img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--r-md, 14px); border: 1px solid var(--rule-soft); background: #fff; }
+.trades .trade-contain img { object-fit: contain; }
+.trades span { display: block; margin-top: 0.45rem; font-size: 0.8rem; line-height: 1.3; color: var(--hai); }
+.team-sub { margin: clamp(3rem, 6vw, 4.5rem) 0 1.5rem; font-size: clamp(1.4rem, 2.4vw, 1.75rem); }
+.defines { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+.defines li { margin: 0; padding: 1.4rem 1.4rem 1.5rem; background: var(--ivory); border: 1px solid var(--rule-soft); border-radius: var(--r-md, 14px); }
+.defines b { display: flex; align-items: center; gap: 0.6rem; font-family: var(--serif); font-weight: 500; font-size: 1.1rem; color: var(--olive); }
+.defines b::before { content: ""; flex: none; width: 0.75rem; height: 0.75rem; background: var(--sand); clip-path: polygon(50% 0, 59% 41%, 100% 50%, 59% 59%, 50% 100%, 41% 59%, 0 50%, 41% 41%); }
+.defines span { display: block; margin-top: 0.55rem; color: var(--hai); font-size: 0.97rem; }
+.team-sign { margin-top: 2rem; font-family: var(--serif); font-style: italic; font-size: 1.2rem; color: var(--olive); text-align: center; }
+@media (max-width: 860px) {
+  .team-grid { grid-template-columns: 1fr; }
+  .team-media { position: static; }
+  .defines { grid-template-columns: 1fr; }
+}
+@media (min-width: 861px) and (max-width: 1100px) { .defines { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
