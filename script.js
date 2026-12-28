@@ -215,3 +215,35 @@
   }, { threshold: 0.12, rootMargin: "0px 0px -6% 0px" });
   items.forEach((el) => observer.observe(el));
 })();
+
+
+// Storyboard (About page): each story's text, then its panels row by row,
+// left to right, appear as the reader scrolls down to them.
+(() => {
+  "use strict";
+  const boards = document.querySelectorAll(".storyboard");
+  if (!boards.length || !("IntersectionObserver" in window)) return;
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (!entry.isIntersecting) return;
+      const el = entry.target;
+      observer.unobserve(el);
+      if (el.classList.contains("story-text")) {
+        Array.from(el.children).forEach((child, i) => child.style.setProperty("--sb-delay", i * 120 + "ms"));
+        el.classList.add("in");
+        return;
+      }
+      el.querySelectorAll(".sb-panel").forEach((panel, i) => {
+        panel.style.setProperty("--sb-delay", i * 260 + "ms");
+        panel.classList.add("in");
+      });
+    });
+  }, { threshold: 0.35, rootMargin: "0px 0px -8% 0px" });
+
+  boards.forEach((board) => {
+    board.classList.add("sb-anim");
+    board.querySelectorAll(".story-text, .sb-row").forEach((el) => observer.observe(el));
+  });
+})();
