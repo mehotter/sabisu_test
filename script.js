@@ -184,7 +184,7 @@
     [".hero2-grid > :first-child, .team-copy, .page-head-row > :first-child, .split > :first-child, .teaser > :first-child, .hive-layout > :first-child, .contact-grid > :first-child", "reveal-left"],
     [".hero2-grid > :last-child, .split > :last-child, .teaser > :last-child, .contact-grid > :last-child", "reveal-right"],
     [".hive li, .page-head .seal, .swatch", "reveal-zoom"],
-    [".band-head, .head-row, .trust, .defines li, .team-photo, .trades li, .team-sign, .tile, .card, .service, .commitment, .steps li, .belief, .review, .table-wrap, .table-note, .closing, .reach a, .photo-row .ph, .video-ph, .score, .chips, .sample-note, .footer-grid > *", ""],
+    [".band-head, .head-row, .trust, .mantra li, .why li, .defines li, .team-photo, .trades li, .team-sign, .tile, .card, .service, .commitment, .steps li, .belief, .review, .table-wrap, .table-note, .closing, .reach a, .photo-row .ph, .video-ph, .score, .chips, .sample-note, .footer-grid > *", ""],
   ];
   const seen = new Set();
   const items = [];
@@ -246,4 +246,59 @@
     board.classList.add("sb-anim");
     board.querySelectorAll(".story-text, .sb-row").forEach((el) => observer.observe(el));
   });
+})();
+
+
+// Home: story ticker. One story at a time; its panels appear one by one,
+// it holds, then the next story follows. Pause button and dots for control.
+(() => {
+  "use strict";
+  const ticker = document.querySelector(".ticker");
+  if (!ticker) return;
+  const stories = Array.from(ticker.querySelectorAll(".tk-story"));
+  const dots = Array.from(ticker.querySelectorAll(".tk-dot"));
+  const pauseBtn = ticker.querySelector(".tk-pause");
+  const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const STEP = 750, HOLD = 3800, FADE = 600;
+  let current = 0, timers = [], paused = reduced;
+
+  const clear = () => { timers.forEach(clearTimeout); timers = []; };
+  const later = (fn, ms) => timers.push(setTimeout(fn, ms));
+
+  const play = (i, animate) => {
+    clear();
+    stories.forEach((s, n) => { s.hidden = n !== i; s.classList.remove("out"); });
+    dots.forEach((d, n) => d.setAttribute("aria-current", String(n === i)));
+    current = i;
+    const panels = Array.from(stories[i].querySelectorAll(".sb-panel"));
+    if (!animate) {
+      panels.forEach((p) => p.classList.add("in"));
+    } else {
+      panels.forEach((p) => p.classList.remove("in"));
+      panels.forEach((p, n) => later(() => p.classList.add("in"), 80 + n * STEP));
+    }
+    if (paused) return;
+    later(() => {
+      stories[i].classList.add("out");
+      later(() => play((i + 1) % stories.length, true), FADE);
+    }, (animate ? panels.length * STEP : 0) + HOLD);
+  };
+
+  if (!reduced) ticker.classList.add("tk-anim");
+  dots.forEach((d, n) => d.addEventListener("click", () => play(n, !reduced)));
+  if (pauseBtn) {
+    if (reduced) { pauseBtn.textContent = "Play"; pauseBtn.setAttribute("aria-pressed", "true"); }
+    pauseBtn.addEventListener("click", () => {
+      paused = !paused;
+      pauseBtn.textContent = paused ? "Play" : "Pause";
+      pauseBtn.setAttribute("aria-pressed", String(paused));
+      if (paused) { clear(); stories[current].querySelectorAll(".sb-panel").forEach((p) => p.classList.add("in")); }
+      else play((current + 1) % stories.length, !reduced);
+    });
+  }
+  document.addEventListener("visibilitychange", () => {
+    if (document.hidden) clear();
+    else if (!paused) play(current, false);
+  });
+  play(0, !reduced);
 })();

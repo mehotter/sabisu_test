@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Sabisu — Premium home repairs: electrical, plumbing, carpentry, appliances</title>
-  <meta name="description" content="Sabisu offers four premium home services: electrical, plumbing, carpentry and appliance service, at a fixed price agreed before work begins.">
+  <title>Sabisu — Personalized lifestyle and family support services</title>
+  <meta name="description" content="Sabisu, from the Japanese word for service: your trusted lifestyle and family support partner in Bengaluru, available 24 hours a day.">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%234C582D'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%23B4A279' stroke-width='1.6'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -23,11 +23,8 @@
       <a href="index.html" aria-current="page">Home</a>
       <a href="about.html">About us</a>
       <a href="services.html">Services</a>
-      <a href="capabilities.html">Capabilities</a>
-      <a href="media.html">Media</a>
       <a href="reviews.html">Reviews</a>
-      <a href="contact.html">Contact</a>
-      <a class="btn btn-solid" href="contact.html#reserve">Reserve a visit</a>
+      <a class="btn btn-solid" href="contact.html">Contact us</a>
     </nav>
   </div>
 </header>
@@ -36,318 +33,95 @@
 
 <main>
 
-  <!-- 1. Hero -->
-  <section class="hero2">
-    <div class="wrap">
-      <div class="hero2-grid">
-        <div>
-          <h1>Thoughtful service. Lasting impact.</h1>
-          <p class="lede">Electrical, plumbing, carpentry and appliance service by qualified technicians. A fixed price before work begins, and every job tested before we leave.</p>
-
-          <form class="book-card" action="contact.html" method="get">
-            <div class="field">
-              <label for="hero-service">What needs attention?</label>
-              <select id="hero-service" name="service">
-                <option value="electrical">Electrical</option>
-                <option value="plumbing">Plumbing</option>
-                <option value="carpentry">Carpentry</option>
-                <option value="appliance">Appliance service</option>
-              </select>
-            </div>
-            <div class="field">
-              <label for="hero-date">Preferred day</label>
-              <input id="hero-date" name="date" type="date">
-            </div>
-            <button class="btn btn-solid" type="submit">Reserve a visit</button>
-          </form>
-          <ul class="hero-points">
-            <li>Qualified, verified technicians</li>
-            <li>Genuine parts with a bill</li>
-            <li>Open 8 am to 8 pm, every day</li>
-          </ul>
-          <p class="hero-note">Serving select neighbourhoods in Bengaluru. Nothing is charged until the work is done.</p>
+  <section class="home-hero" aria-labelledby="home-title">
+    <div class="wrap home-grid">
+      <div class="home-copy">
+        <p class="home-tagline">Thoughtful service. Lasting impact.</p>
+        <h1 id="home-title" class="home-title">Sabisu <span class="sep" aria-hidden="true">|</span> <span lang="ja">サービス</span></h1>
+        <p class="home-sub">Personalized Lifestyle &amp; Family Support Services</p>
+        <div class="home-meaning">
+          <p>The name <strong>Sabisu</strong> draws inspiration from the Japanese word <span lang="ja">サービス</span> (<em>Sābisu</em>), meaning <em>service</em>. We chose this name because service is at the heart of everything we believe in. To us, it means more than simply delivering a solution: it is about being present, understanding individual needs, taking ownership and making a meaningful difference. <strong>Sabisu</strong> represents our commitment to thoughtful, personalized care and the belief that genuine service is built on trust, responsibility and lasting relationships.</p>
+          <p>Life gets busy, responsibilities take us places, and we cannot always be physically present when our homes or loved ones need attention. Whether you are travelling, living in another city or managing a demanding professional life, <strong>Sabisu</strong> is your trusted lifestyle and family support partner. From home repairs and maintenance to advisory services, product sourcing and everyday needs, we bring multiple solutions under one trusted relationship. Your family can reach out to us directly, while we keep you informed every step of the way.</p>
         </div>
-
-        <div class="collage">
-          <figure class="ph"><img src="https://images.unsplash.com/photo-1792269244087-57f1eb3b714d?auto=format&fit=crop&w=900&q=70" alt="A living room with dark velvet sofas and gold tables on a marble floor"></figure>
-          <figure class="ph"><img src="https://images.unsplash.com/photo-1771681744660-d3ff70bc24a2?auto=format&fit=crop&w=700&q=70" alt="A bathroom sink with a polished brass tap"></figure>
-          <figure class="ph"><img src="https://images.unsplash.com/photo-1600684388091-627109f3cd60?auto=format&fit=crop&w=700&q=70" alt="A modern kitchen with built-in appliances"></figure>
-          <div class="float-card float-a"><span class="stars" aria-hidden="true">★</span><span><strong>4.8 out of 5</strong>average customer rating</span></div>
-          <div class="float-card float-b"><span><strong>30 days</strong>warranty on our workmanship</span></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 2. What are you looking for today? -->
-  <section class="looking band-raised" aria-labelledby="services-title">
-    <div class="wrap hive-layout">
-      <div>
-        <h2 id="services-title">What are you looking for today?</h2>
-        <p>We offer four services for now, and do each of them properly. Choose one to see what it covers and what it costs.</p>
-        <a class="btn" href="services.html">See all four services</a>
-      </div>
-      <ul class="hive" aria-label="Our services">
-        <li><span class="hex hex-core"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 0c2.600 28 19 44.600 50 50-31 5.400-47.400 22-50 50-2.600-28-19-44.600-50-50 31-5.400 47.400-22 50-50z"/></svg><span>Our services</span></span></li>
-        <li><a class="hex" href="services.html#electrical"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L5 13h6l-1 9 8-11h-6z"/></svg><span>Electrical</span><small>from ₹499</small></a></li>
-        <li><a class="hex" href="services.html#plumbing"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c3 4 6 7 6 11a6 6 0 0 1-12 0c0-4 3-7 6-11z"/></svg><span>Plumbing</span><small>from ₹499</small></a></li>
-        <li><a class="hex" href="services.html#carpentry"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4l6 6-3 3-6-6z"/><path d="M12.500 8.500L4 17v3h3l8.500-8.500"/></svg><span>Carpentry</span><small>from ₹599</small></a></li>
-        <li><a class="hex" href="services.html#appliance"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><circle cx="12" cy="13" r="4"/><path d="M8 6h2"/></svg><span>Appliance service</span><small>from ₹599</small></a></li>
-      </ul>
-    </div>
-  </section>
-
-  <section class="band" aria-label="At a glance" style="padding-block:clamp(2.5rem,5vw,4rem)">
-    <div class="wrap">
-      <div class="trust" style="margin-top:0">
-        <div><strong>4</strong><span>services, each with its own specialists</span></div>
-        <div><strong>Fixed</strong><span>price agreed before work begins</span></div>
-        <div><strong>2 hours</strong><span>to a confirmation call</span></div>
-        <div><strong>8 to 8</strong><span>open every day of the week</span></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 3. Ways to book -->
-  <section class="band band-raised" aria-labelledby="plans-title">
-    <div class="wrap">
-      <div class="head-row">
-        <div>
-          <h2 id="plans-title">Ways to book</h2>
-          <p>One repair or a standing arrangement. Swipe to see them all.</p>
-        </div>
-        <div class="arrows">
-          <button class="arrow" type="button" data-scroll="plans" data-dir="prev" aria-label="Previous plans">‹</button>
-          <button class="arrow" type="button" data-scroll="plans" data-dir="next" aria-label="Next plans">›</button>
-        </div>
-      </div>
-      <div class="scroller" id="plans" tabindex="0" aria-label="Ways to book">
-        <article class="card">
-          <span class="tag">No commitment</span>
-          <h3>Single visit</h3>
-          <p>One repair or installation, whenever you need it.</p>
-          <ul><li>Diagnosis first, then a fixed price</li><li>Free reschedule up to 12 hours before</li><li>30-day workmanship warranty</li></ul>
-          <a class="btn" href="contact.html#reserve">Reserve a visit</a>
-        </article>
-        <article class="card">
-          <span class="tag">New to the city</span>
-          <h3>Move-in setup</h3>
-          <p>Everything fitted and working before you unpack.</p>
-          <ul><li>Lights, fans and curtain rods fitted</li><li>Televisions and shelves mounted</li><li>Appliances connected and tested</li></ul>
-          <a class="btn" href="contact.html?service=carpentry#reserve">Plan a move-in</a>
-        </article>
-        <article class="card">
-          <span class="tag">Once a year</span>
-          <h3>Home health check</h3>
-          <p>A full inspection of wiring, plumbing and appliances, with a written report.</p>
-          <ul><li>Distribution board and earthing tested</li><li>Taps, drains and heaters checked</li><li>Small faults fixed on the spot</li></ul>
-          <a class="btn" href="contact.html?service=electrical#reserve">Book a health check</a>
-        </article>
-        <article class="card">
-          <span class="tag">Before summer</span>
-          <h3>Seasonal appliance care</h3>
-          <p>Air conditioners, purifiers and fridges serviced before they are needed most.</p>
-          <ul><li>All units in one visit</li><li>Genuine filters and parts</li><li>We remind you; you just confirm</li></ul>
-          <a class="btn" href="contact.html?service=appliance#reserve">Schedule a service</a>
-        </article>
-        <article class="card">
-          <span class="tag">Companies</span>
-          <h3>Residence maintenance</h3>
-          <p>Ongoing repairs for staff housing and guest houses.</p>
-          <ul><li>One account manager</li><li>One monthly invoice</li><li>A report after every visit</li></ul>
-          <a class="btn" href="capabilities.html">See how it works</a>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- 4. Comparison -->
-  <section class="band" aria-labelledby="compare-title">
-    <div class="wrap">
-      <div class="head-row">
-        <div>
-          <h2 id="compare-title">How Sabisu is different</h2>
-          <p>What you get with us, next to a typical on-demand booking app.</p>
-        </div>
-      </div>
-      <div class="table-wrap">
-        <table>
-          <thead>
-            <tr><th scope="col"><span class="vh">What is compared</span></th><th scope="col" class="col-us">Sabisu</th><th scope="col">Typical booking app</th></tr>
-          </thead>
-          <tbody>
-            <tr><th scope="row">Services offered</th><td class="col-us">Four, each with its own specialists</td><td class="them">Hundreds, across many trades</td></tr>
-            <tr><th scope="row">Who comes</th><td class="col-us">Our own qualified, verified technicians</td><td class="them">Whoever is nearest and free</td></tr>
-            <tr><th scope="row">Price</th><td class="col-us">Fixed and agreed before work begins</td><td class="them">Can grow with add-ons on the day</td></tr>
-            <tr><th scope="row">Parts</th><td class="col-us">Genuine, shown to you, with a bill</td><td class="them">Varies by professional</td></tr>
-            <tr><th scope="row">When the job is done</th><td class="col-us">Tested in front of you, area left clean</td><td class="them">A rating request</td></tr>
-            <tr><th scope="row">If the fault returns</th><td class="col-us">We come back free within 30 days</td><td class="them">Raise a ticket and wait</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
-  </section>
-
-  <!-- 5. How a visit goes -->
-  <section class="band band-raised" aria-labelledby="visit-title">
-    <div class="wrap">
-      <div class="band-head"><h2 id="visit-title">How a visit goes</h2></div>
-      <ol class="steps">
-        <li><h3>You reserve</h3><p>Choose a service and a day, and tell us what is wrong.</p></li>
-        <li><h3>We call</h3><p>Within two working hours we confirm the time and ask a few questions so the right person and parts arrive.</p></li>
-        <li><h3>We diagnose</h3><p>The technician inspects the problem and gives you a fixed price before any work begins.</p></li>
-        <li><h3>We fix and test</h3><p>The work is done, tested in front of you, and the area is left clean.</p></li>
-        <li><h3>We stand by it</h3><p>Our workmanship is covered for 30 days. If the fault returns, so do we, at no charge.</p></li>
-      </ol>
-    </div>
-  </section>
-
-  <!-- 6. Commitments -->
-  <section class="band" aria-labelledby="hold-title">
-    <div class="wrap">
-      <div class="band-head"><h2 id="hold-title">What you can hold us to</h2></div>
-      <div class="commitments">
-        <div class="commitment">
-          <h3>A price agreed before work begins</h3>
-          <p>You approve the quote after the diagnosis. Nothing is added afterwards without your say.</p>
-        </div>
-        <div class="commitment">
-          <h3>Qualified, verified people</h3>
-          <p>Licensed electricians, trained plumbers and carpenters, and brand-trained appliance technicians, all background-checked.</p>
-        </div>
-        <div class="commitment">
-          <h3>Genuine parts, with a bill</h3>
-          <p>We show you the part before fitting it and hand back the one we replaced.</p>
-        </div>
-        <div class="commitment">
-          <p class="seal" lang="ja" title="Hoshō: guarantee">保証</p>
-          <h3>The 30-day warranty</h3>
-          <p>If the same fault returns within 30 days, we come back and put it right, free.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 7. About teaser -->
-  <section class="band band-ruled" aria-labelledby="about-title">
-    <div class="wrap teaser">
-      <div class="star-wrap"><svg class="star-mark" viewBox="0 0 100 100" role="img" aria-label="Sabisu star"><g fill="currentColor"><path d="M50 0c2.600 28 19 44.600 50 50-31 5.400-47.400 22-50 50-2.600-28-19-44.600-50-50 31-5.400 47.400-22 50-50z"/></g></svg></div>
-      <div>
-        <h2 id="about-title">Service, said the Japanese way.</h2>
-        <p>Sabisu is how “service” is written and spoken in Japanese. We borrowed the word, and the idea behind it: notice what a guest will need, and attend to it before they ask.</p>
-        <p>Our star stands for the standard we hold ourselves to on every visit.</p>
-        <a class="btn" href="about.html">Read our story</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- 8. Reviews -->
-  <section class="band band-raised" aria-labelledby="reviews-title">
-    <div class="wrap">
-      <div class="head-row">
-        <div>
-          <h2 id="reviews-title">Rated 4.8 by the homes we look after</h2>
-          <p>Published as written, including the ones that tell us where to improve. <a href="reviews.html">Read all reviews</a></p>
-        </div>
-        <div class="arrows">
-          <button class="arrow" type="button" data-scroll="home-reviews" data-dir="prev" aria-label="Previous reviews">‹</button>
-          <button class="arrow" type="button" data-scroll="home-reviews" data-dir="next" aria-label="Next reviews">›</button>
-        </div>
-      </div>
-      <!-- PLACEHOLDER: sample reviews. Replace with verified customer reviews before launch. -->
-      <div class="scroller" id="home-reviews" tabindex="0" aria-label="Customer reviews">
-        <article class="card card-review">
-          <span class="stars" role="img" aria-label="5 out of 5">★★★★★</span>
-          <blockquote>The electrician found a loose neutral that two others had missed, fixed it, and then tested every socket in the flat without being asked.</blockquote>
-          <div class="review-who">Meera S., Indiranagar</div>
-          <div class="review-what">Electrical</div>
-        </article>
-        <article class="card card-review">
-          <span class="stars" role="img" aria-label="5 out of 5">★★★★★</span>
-          <blockquote>A leak behind the bathroom wall, traced with a meter rather than a hammer. One tile lifted, one joint replaced, and the wall put back the same day.</blockquote>
-          <div class="review-who">Arjun R., Koramangala</div>
-          <div class="review-what">Plumbing</div>
-        </article>
-        <article class="card card-review">
-          <span class="stars" role="img" aria-label="5 out of 5">★★★★★</span>
-          <blockquote>Our wardrobe doors had not closed properly in years. New channels and hinges, and now they shut with one finger.</blockquote>
-          <div class="review-who">Priya N., Whitefield</div>
-          <div class="review-what">Carpentry</div>
-        </article>
-        <article class="card card-review">
-          <span class="stars" role="img" aria-label="4 out of 5">★★★★<span class="off">★</span></span>
-          <blockquote>Very thorough air conditioner service. The technician ran forty minutes late in traffic, but called ahead and stayed until all three units were done.</blockquote>
-          <div class="review-who">Rohan D., HSR Layout</div>
-          <div class="review-what">Appliance service</div>
-        </article>
-        <article class="card card-review">
-          <span class="stars" role="img" aria-label="5 out of 5">★★★★★</span>
-          <blockquote>We had just moved from Singapore. They mounted the televisions, fitted the lights and connected the washing machine in one visit.</blockquote>
-          <div class="review-who">Daniel K., Sadashivanagar</div>
-          <div class="review-what">Carpentry</div>
-        </article>
-        <article class="card card-review">
-          <span class="stars" role="img" aria-label="5 out of 5">★★★★★</span>
-          <blockquote>The price quoted before the work was the price I paid, even though the washing machine needed a second part. That alone will bring me back.</blockquote>
-          <div class="review-who">Farah A., Koramangala</div>
-          <div class="review-what">Appliance service</div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- 9. Areas and questions -->
-  <section class="band" aria-labelledby="faq-title">
-    <div class="wrap split">
-      <div class="split-head">
-        <h2 id="faq-title">Good to know</h2>
-        <p>We currently work in these Bengaluru neighbourhoods. Share your address when you reserve and we will confirm straight away.</p>
-        <ul class="area-chips" style="margin-top:1.5rem">
-          <li>Indiranagar</li><li>Koramangala</li><li>HSR Layout</li><li>Jayanagar</li><li>Malleshwaram</li><li>Sadashivanagar</li><li>Whitefield</li>
-        </ul>
-      </div>
-      <div class="faq">
-        <details open>
-          <summary>Is there a charge just for the visit?</summary>
-          <p>There is a small inspection fee, shown when you reserve. If you go ahead with the repair, it is taken off the bill.</p>
-        </details>
-        <details>
-          <summary>Is the price really fixed?</summary>
-          <p>Yes. After the diagnosis the technician gives you one price for labour and parts. Work starts only when you approve it.</p>
-        </details>
-        <details>
-          <summary>Do you bring the parts?</summary>
-          <p>Common parts travel with the technician. Anything unusual is ordered and fitted on a second visit at no extra visit charge.</p>
-        </details>
-        <details>
-          <summary>How do I pay?</summary>
-          <p>After the work is tested. We accept UPI, cards and bank transfer, and send a receipt the same day.</p>
-        </details>
-        <details>
-          <summary>Do you handle emergencies?</summary>
-          <p>Call us between 8 am and 8 pm. For a burst pipe or a power failure we send the nearest free technician first.</p>
-        </details>
-      </div>
-    </div>
-  </section>
-
-  <!-- 10. Contact -->
-  <section class="band band-ruled" aria-labelledby="closing-title">
-    <div class="wrap">
-      <div class="closing">
-        <div>
-          <h2 id="closing-title">Something at home needs fixing?</h2>
-          <p>Reserve online in a minute, or speak to us first. Lines are open 8 am to 8 pm, every day.</p>
-        </div>
-        <div class="closing-actions">
+        <p class="home-pull">With Sabisu, you are never just reaching out to a service provider. You are reaching out to someone who genuinely cares.</p>
+        <div class="home-actions">
           <a class="btn btn-solid" href="contact.html#reserve">Reserve a visit</a>
+          <a href="about.html">Why Sabisu?</a>
         </div>
       </div>
-      <div class="reach" style="margin-top:1.1rem">
-        <a href="tel:+910000000000"><small>Call us</small><strong>+91 00000 00000</strong></a>
-        <a href="https://wa.me/910000000000"><small>WhatsApp</small><strong>Message us</strong></a>
-        <a href="mailto:care@sabisu.example"><small>Email</small><strong>care@sabisu.example</strong></a>
-      </div>
+
+      <aside class="ticker" aria-label="Sabisu stories" aria-roledescription="carousel">
+        <div class="ticker-frame">
+          <div class="ticker-stage" aria-live="off">
+            <div class="tk-story" data-story="1" role="group" aria-roledescription="slide" aria-label="Story 1 of 4">
+              <div class="sb-row">
+                <img class="sb-panel" src="assets/story/s1-1-1.webp" width="652" height="252" style="flex-grow:652" alt="A mother at a broken oven showing an error, her two children watching" loading="lazy" decoding="async">
+                <img class="sb-panel" src="assets/story/s1-1-2.webp" width="676" height="252" style="flex-grow:676" alt="The mother calls her husband, worried" loading="lazy" decoding="async">
+              </div>
+              <div class="sb-row">
+                <img class="sb-panel" src="assets/story/s1-2-1.webp" width="652" height="246" style="flex-grow:652" alt="Her husband at the airport, on the phone: “Don’t worry. Just call Sabisu. They’ll take care of it.”" loading="lazy" decoding="async">
+                <img class="sb-panel" src="assets/story/s1-2-2.webp" width="676" height="246" style="flex-grow:676" alt="A Sabisu technician repairs the oven while the family watches" loading="lazy" decoding="async">
+              </div>
+              <div class="sb-row">
+                <img class="sb-panel" src="assets/story/s1-3-1.webp" width="1338" height="238" style="flex-grow:1338" alt="The family laughing together over dinner, beside the Sabisu card: Thoughtful service. Lasting impact." loading="lazy" decoding="async">
+              </div>
+            </div>
+            <div class="tk-story" data-story="2" role="group" aria-roledescription="slide" aria-label="Story 2 of 4" hidden>
+              <div class="sb-row">
+                <img class="sb-panel" src="assets/story/s2-1-1.webp" width="668" height="256" style="flex-grow:668" alt="A girl inside the house, struggling with a stuck lock: “The lock is stuck…”" loading="lazy" decoding="async">
+                <img class="sb-panel" src="assets/story/s2-1-2.webp" width="668" height="256" style="flex-grow:668" alt="Her mother outside the door: “I can’t get in… She’s inside!”" loading="lazy" decoding="async">
+              </div>
+              <div class="sb-row">
+                <img class="sb-panel" src="assets/story/s2-2-1.webp" width="668" height="230" style="flex-grow:668" alt="She calls her husband, who says: “Don’t panic. Call Sabisu.”" loading="lazy" decoding="async">
+                <img class="sb-panel" src="assets/story/s2-2-2.webp" width="278" height="230" style="flex-grow:278" alt="A phone showing a call to Sabisu: “We’re here to help”" loading="lazy" decoding="async">
+                <img class="sb-panel" src="assets/story/s2-2-3.webp" width="382" height="230" style="flex-grow:382" alt="A Sabisu technician repairs the door lock" loading="lazy" decoding="async">
+              </div>
+              <div class="sb-row">
+                <img class="sb-panel" src="assets/story/s2-3-1.webp" width="668" height="250" style="flex-grow:668" alt="Mother and daughter hug once the door is open" loading="lazy" decoding="async">
+                <img class="sb-panel" src="assets/story/s2-3-2.webp" width="666" height="250" style="flex-grow:666" alt="Sabisu card: Thoughtful service. Lasting impact." loading="lazy" decoding="async">
+              </div>
+            </div>
+            <div class="tk-story" data-story="3" role="group" aria-roledescription="slide" aria-label="Story 3 of 4" hidden>
+              <div class="sb-row">
+                <img class="sb-panel" src="assets/story/s3-1-1.webp" width="656" height="252" style="flex-grow:656" alt="A woman in her kitchen: “I’ve been asking you for days to arrange someone to clean the hob and chimney!”" loading="lazy" decoding="async">
+                <img class="sb-panel" src="assets/story/s3-1-2.webp" width="676" height="252" style="flex-grow:676" alt="Her husband at work, stressed: “I’m sorry, darling. It’s been crazy at work. I’ll arrange it, I promise!”" loading="lazy" decoding="async">
+              </div>
+              <div class="sb-row">
+                <img class="sb-panel" src="assets/story/s3-2-1.webp" width="822" height="232" style="flex-grow:822" alt="She picks up her phone: “Actually, I’ll take care of it myself! I’ll call Sabisu.”" loading="lazy" decoding="async">
+                <img class="sb-panel" src="assets/story/s3-2-2.webp" width="512" height="232" style="flex-grow:512" alt="She opens the door to a smiling Sabisu technician" loading="lazy" decoding="async">
+              </div>
+              <div class="sb-row">
+                <img class="sb-panel" src="assets/story/s3-3-1.webp" width="430" height="254" style="flex-grow:430" alt="The technician cleans the hob carefully" loading="lazy" decoding="async">
+                <img class="sb-panel" src="assets/story/s3-3-2.webp" width="484" height="254" style="flex-grow:484" alt="She admires the clean kitchen and messages: “Looks great! Thank you, Sabisu!”" loading="lazy" decoding="async">
+                <img class="sb-panel" src="assets/story/s3-3-3.webp" width="410" height="254" style="flex-grow:410" alt="Sabisu card: Thoughtful service. Lasting impact." loading="lazy" decoding="async">
+              </div>
+            </div>
+            <div class="tk-story" data-story="4" role="group" aria-roledescription="slide" aria-label="Story 4 of 4" hidden>
+              <div class="sb-row">
+                <img class="sb-panel" src="assets/story/s4-1-1.webp" width="654" height="260" style="flex-grow:654" alt="Water gushing from a broken bathroom tap as a woman looks on in alarm" loading="lazy" decoding="async">
+                <img class="sb-panel" src="assets/story/s4-1-2.webp" width="682" height="260" style="flex-grow:682" alt="She calls her husband: “The tap has broken! The bathroom is flooded!” He replies: “Sorry, I’m in a meeting. I’ll call you later.”" loading="lazy" decoding="async">
+              </div>
+              <div class="sb-row">
+                <img class="sb-panel" src="assets/story/s4-2-1.webp" width="610" height="238" style="flex-grow:610" alt="On the phone: “I’ll call Sabisu. They’ll take care of it.”" loading="lazy" decoding="async">
+                <img class="sb-panel" src="assets/story/s4-2-2.webp" width="722" height="238" style="flex-grow:722" alt="A Sabisu plumber fixes the tap" loading="lazy" decoding="async">
+              </div>
+              <div class="sb-row">
+                <img class="sb-panel" src="assets/story/s4-3-1.webp" width="690" height="244" style="flex-grow:690" alt="She smiles and thanks the Sabisu technician" loading="lazy" decoding="async">
+                <img class="sb-panel" src="assets/story/s4-3-2.webp" width="644" height="244" style="flex-grow:644" alt="Sabisu card: Thoughtful service. Lasting impact." loading="lazy" decoding="async">
+              </div>
+            </div>
+          </div>
+          <div class="ticker-controls">
+            <div class="ticker-dots" role="group" aria-label="Choose a story">
+              <button type="button" class="tk-dot" aria-label="Story 1" aria-current="true"></button>
+              <button type="button" class="tk-dot" aria-label="Story 2"></button>
+              <button type="button" class="tk-dot" aria-label="Story 3"></button>
+              <button type="button" class="tk-dot" aria-label="Story 4"></button>
+            </div>
+            <button type="button" class="tk-pause" aria-pressed="false">Pause</button>
+          </div>
+        </div>
+      </aside>
     </div>
   </section>
 
@@ -366,10 +140,8 @@
           <li><a href="index.html">Home</a></li>
           <li><a href="about.html">About us</a></li>
           <li><a href="services.html">Services</a></li>
-          <li><a href="capabilities.html">Capabilities</a></li>
-          <li><a href="media.html">Media</a></li>
           <li><a href="reviews.html">Reviews</a></li>
-          <li><a href="contact.html">Contact</a></li>
+          <li><a href="contact.html">Contact us</a></li>
         </ul>
       </div>
       <div>
@@ -377,15 +149,15 @@
         <ul>
           <li><a href="tel:+910000000000">+91 00000 00000</a></li>
           <li><a href="mailto:care@sabisu.example">care@sabisu.example</a></li>
-          <li><a href="contact.html#reserve">Reserve a visit</a></li>
+          <li><a href="contact.html#reserve">Contact us</a></li>
         </ul>
       </div>
       <div>
         <h2>Hours</h2>
         <ul>
-          <li>Visits: 8 am to 8 pm</li>
-          <li>Phone: 8 am to 8 pm</li>
-          <li>Every day of the week</li>
+          <li>Open 24 hours a day</li>
+          <li>7 days a week</li>
+          <li>Including holidays</li>
         </ul>
       </div>
     </div>

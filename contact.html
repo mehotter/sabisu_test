@@ -22,11 +22,8 @@
       <a href="index.html">Home</a>
       <a href="about.html">About us</a>
       <a href="services.html">Services</a>
-      <a href="capabilities.html">Capabilities</a>
-      <a href="media.html">Media</a>
       <a href="reviews.html">Reviews</a>
-      <a href="contact.html" aria-current="page">Contact</a>
-      <a class="btn btn-solid" href="contact.html#reserve">Reserve a visit</a>
+      <a class="btn btn-solid" href="contact.html" aria-current="page">Contact us</a>
     </nav>
   </div>
 </header>
@@ -37,7 +34,7 @@
     <div class="wrap page-head-row">
       <div>
         <h1>Reserve a visit, or just ask us something.</h1>
-        <p class="lede">Tell us what needs fixing. We call back within two working hours to confirm the time and your fixed price. Nothing is charged until the work is done and tested.</p>
+        <p class="lede">Tell us what needs attention, at home or for your family. We are here 24 hours a day, 7 days a week, and we call you back to confirm the time.</p>
       </div>
       <p class="seal" lang="ja" title="Otoiawase: enquiries">お問い合わせ</p>
     </div>
@@ -61,12 +58,13 @@
             </div>
             <div class="field span-2">
               <label for="r-service">Service</label>
-              <select id="r-service" name="service" required data-error="Choose a service. If you are unsure, pick the closest and tell us in the notes.">
+              <select id="r-service" name="service" required data-error="Choose a service. If it is not listed, pick Something else and tell us in the notes.">
                 <option value="">Choose a service</option>
                 <option value="electrical">Electrical</option>
                 <option value="plumbing">Plumbing</option>
                 <option value="carpentry">Carpentry</option>
                 <option value="appliance">Appliance service</option>
+                <option value="other">Something else</option>
               </select>
             </div>
             <div class="field">
@@ -80,9 +78,11 @@
             <fieldset class="field span-2">
               <legend>Preferred time</legend>
               <div class="choice-row">
-                <label><input type="radio" name="window" value="morning" checked> Morning, 8 to 12</label>
+                <label><input type="radio" name="window" value="asap" checked> As soon as possible</label>
+                <label><input type="radio" name="window" value="morning"> Morning, 8 to 12</label>
                 <label><input type="radio" name="window" value="afternoon"> Afternoon, 12 to 4</label>
                 <label><input type="radio" name="window" value="evening"> Evening, 4 to 8</label>
+                <label><input type="radio" name="window" value="night"> Night, 8 pm to 8 am</label>
               </div>
             </fieldset>
             <div class="field span-2">
@@ -100,7 +100,7 @@
           <p class="seal" lang="ja" title="Yoyaku: reserved">予約</p>
           <h3>Visit requested</h3>
           <p><strong data-summary></strong></p>
-          <p>We will call within two working hours to confirm the time and your fixed price. If it is after 8 pm, expect our call tomorrow morning.</p>
+          <p>We will call you shortly to confirm the time. We are available 24 hours a day, 7 days a week.</p>
           <p><a href="services.html">Read what your service includes</a></p>
         </div>
       </div>
@@ -110,11 +110,11 @@
         <dl class="direct">
           <div>
             <dt>Call</dt>
-            <dd><a href="tel:+910000000000">+91 00000 00000</a><small>8 am to 8 pm, every day</small></dd>
+            <dd><a href="tel:+910000000000">+91 00000 00000</a><small>24 hours a day, 7 days a week</small></dd>
           </div>
           <div>
             <dt>WhatsApp</dt>
-            <dd><a href="https://wa.me/910000000000">Message us</a><small>We reply within the hour during open hours</small></dd>
+            <dd><a href="https://wa.me/910000000000">Message us</a><small>We reply within the hour, day or night</small></dd>
           </div>
           <div>
             <dt>Email</dt>
@@ -123,10 +123,6 @@
           <div>
             <dt>Where we work</dt>
             <dd>Bengaluru<small>Indiranagar, Koramangala, HSR Layout, Jayanagar, Malleshwaram, Sadashivanagar and Whitefield</small></dd>
-          </div>
-          <div>
-            <dt>After a visit</dt>
-            <dd><a href="tel:+910000000000">Claim the 30-day warranty</a><small>If the same fault returns, call and we come back free</small></dd>
           </div>
         </dl>
       </aside>
@@ -149,10 +145,8 @@
           <li><a href="index.html">Home</a></li>
           <li><a href="about.html">About us</a></li>
           <li><a href="services.html">Services</a></li>
-          <li><a href="capabilities.html">Capabilities</a></li>
-          <li><a href="media.html">Media</a></li>
           <li><a href="reviews.html">Reviews</a></li>
-          <li><a href="contact.html">Contact</a></li>
+          <li><a href="contact.html">Contact us</a></li>
         </ul>
       </div>
       <div>
@@ -160,15 +154,15 @@
         <ul>
           <li><a href="tel:+910000000000">+91 00000 00000</a></li>
           <li><a href="mailto:care@sabisu.example">care@sabisu.example</a></li>
-          <li><a href="contact.html#reserve">Reserve a visit</a></li>
+          <li><a href="contact.html#reserve">Contact us</a></li>
         </ul>
       </div>
       <div>
         <h2>Hours</h2>
         <ul>
-          <li>Visits: 8 am to 8 pm</li>
-          <li>Phone: 8 am to 8 pm</li>
-          <li>Every day of the week</li>
+          <li>Open 24 hours a day</li>
+          <li>7 days a week</li>
+          <li>Including holidays</li>
         </ul>
       </div>
     </div>
